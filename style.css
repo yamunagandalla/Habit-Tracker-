@@ -1,0 +1,92 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== CONTAINER ===== */
+.signup-container {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* ===== FORM CARD ===== */
+.signup-form {
+    background: #1e293b;
+    padding: 40px 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 350px;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.15);
+    text-align: center;
+}
+
+.signup-form h2 {
+    margin-bottom: 25px;
+    color: #38bdf8;
+}
+
+/* ===== INPUTS ===== */
+.signup-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: none;
+    background: #334155;
+    color: #f1f5f9;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.signup-form input:focus {
+    outline: none;
+    box-shadow: 0 0 8px #38bdf8;
+}
+
+/* ===== BUTTON ===== */
+.signup-form button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #22c55e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signup-form button:hover {
+    background: #16a34a;
+    transform: translateY(-2px);
+}
+
+/* ===== LOGIN LINK ===== */
+.login-link {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+.login-link a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
